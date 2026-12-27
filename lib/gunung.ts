@@ -528,6 +528,5 @@ export class Gunung {
     this.ukur.disconnect();
     removeEventListener("pointermove", this.gerak);
     document.removeEventListener("visibilitychange", this.tampak);
-    this.gl.getExtension("WEBGL_lose_context")?.loseContext();
   }
 }
